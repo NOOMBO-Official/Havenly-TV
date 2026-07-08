@@ -1,0 +1,6 @@
+{
+  "name": "Havenly TV",
+  "description": "Android TV wrapper for the Havenly TV web application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
